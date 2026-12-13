@@ -193,26 +193,6 @@ A agenda semanal usa cartões brancos com bordas explícitas e textos pretos par
 
 O diagnóstico completo está em [`android-rendering-diagnosis.md`](android-rendering-diagnosis.md).
 
-## Publicar no GitHub
-
-Antes de publicar, confirme que arquivos locais e segredos não estão sendo adicionados:
-
-```bash
-git status --short
-git diff -- .gitignore app.config.ts README.md
-```
-
-O `.gitignore` exclui `node_modules`, caches, logs, `android/local.properties`, keystores e builds. Não publique tokens, senhas, arquivos `.env` ou credenciais do ambiente Manus. Para criar o primeiro commit do código-fonte:
-
-```bash
-git add .
-git commit -m "docs: preparar código-fonte do RM Estudei Local 2.0.2"
-git branch -M main
-git remote add origin https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
-git push -u origin main
-```
-
-Se o repositório já tiver um remoto configurado, use `git remote -v` para conferi-lo e faça `git push origin main` somente depois de revisar o diff.
 
 ## Limitações conhecidas
 
