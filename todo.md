@@ -1,0 +1,56 @@
+# Project TODO
+
+- [x] Configurar branding do aplicativo com a logo RM Consultoria TI e IoT, incluindo ícones, splash e abertura de 4 segundos
+- [x] Atualizar nome, tema e metadados do aplicativo para a identidade visual RM Estudei Local
+- [x] Implementar armazenamento local persistente para planos, disciplinas, tópicos, registros, revisões, estatísticas e preferências
+- [x] Implementar onboarding local com explicação de privacidade, nome opcional, dias de estudo e fuso horário
+- [x] Implementar dashboard inicial com resumo do plano ativo, revisões do dia, constância, metas e últimas atividades
+- [x] Implementar gerenciamento de planos com criação manual, edição, arquivamento e alternância de plano ativo
+- [x] Implementar editor de disciplinas e tópicos com colagem multilinha e cores por disciplina
+- [x] Implementar geração de planejamento semanal e ciclo de estudos com base em importância, conhecimento e disponibilidade
+- [x] Implementar calendário de blocos de estudo com remanejamento, conclusão e replanejamento
+- [x] Implementar formulário de registro de estudo com tempo, categoria, questões, páginas, videoaulas, comentários e revisão programada
+- [x] Implementar cronômetro local com pausa, retomada e salvamento em registro de estudo
+- [x] Implementar acompanhamento de conteúdos com conclusão, desempenho por tópico e links locais
+- [x] Implementar módulo de revisões com estados programada, atrasada, ignorada e concluída
+- [x] Implementar histórico de estudos com filtros, edição e exclusão
+- [x] Implementar estatísticas locais com KPIs, gráficos e agrupamentos por tempo, disciplina e categoria
+- [x] Implementar módulo de simulados com estilos múltipla escolha e certo/errado
+- [x] Implementar configurações de tema, dias de estudo, limiares de desempenho, intervalos de revisão e notificações
+- [x] Implementar exportação e importação local de dados para backup de uso individual
+- [x] Validar tipagem, lint, testes, hidratação local e fluxos críticos offline
+- [ ] Gerar APK instalável para testes e preparar instruções de validação
+- [x] Adicionar modos de planejamento semanal, ciclo contínuo e híbrido
+- [x] Implementar Centro de recuperação de revisões com missão local e priorização de atrasadas
+- [x] Adicionar testes automatizados para a priorização e capacidade das missões de recuperação
+- [x] Diagnosticar e corrigir o erro de compilação reportado na geração Android
+- [x] Alinhar dependências e plugins Expo exigidos pela compilação Android
+- [x] Reiniciar o ambiente após atualização de dependências e verificar o diagnóstico Expo
+- [x] Ajustar a tela de carregamento para exibir a logo RM completa, sem recorte
+- [x] Reforçar contraste e aparência de botão em todos os controles de ação
+- [x] Implementar importação local de planos por CSV e XLSX, com validação de colunas
+- [x] Fornecer modelo CSV e XLSX de importação compatível com o aplicativo
+- [x] Revisar e completar botões de salvar, adicionar e atualizar em todos os fluxos de cadastro
+- [x] Documentar geração local de APK via Gradle sem compilação remota
+- [x] Corrigir a ação Parar e salvar do cronômetro
+- [x] Corrigir a ação Salvar registro do formulário de estudo
+- [x] Corrigir o botão Mais na área de planejamento após adicionar disciplina
+- [x] Auditar todos os botões e assegurar uma ação funcional ou estado desabilitado explicado
+- [x] Permitir iniciar o registro de estudo diretamente a partir de um próximo bloco no painel inicial
+- [x] Exibir discretamente a versão atual do aplicativo no topo da tela Mais
+- [x] Incluir cronômetro vinculado e ação explícita de salvar na tela Iniciar bloco planejado
+- [x] Corrigir as ações Ativar plano e Arquivar na tela de planos
+- [x] Permitir definir percentual de progresso personalizado por tópico, mantendo a conclusão rápida atual
+- [x] Ajustar a área segura superior para não sobrepor títulos ao relógio e à barra de status do aparelho
+- [x] Listar planos arquivados e permitir reativação para a lista ativa
+- [x] Permitir marcar um ou mais tópicos estudados no registro de estudo
+- [x] Publicar metadados do aplicativo na versão 2.0.0
+- [x] Entregar calendário mensal com indicadores por dia e cores por disciplina
+- [x] Entregar agenda semanal com seleção rápida de datas
+- [x] Exibir resumo diário de planejado, realizado e revisões
+- [x] Permitir iniciar, concluir e reprogramar blocos pelo calendário
+- [x] Ajustar onboarding e formulários para manter campos visíveis com teclado aberto
+- [x] Centralizar cronômetro e permitir pausar/retomar
+- [x] Solicitar acertos, erros, páginas, material e comentários antes de salvar cronômetro
+- [x] Corrigir contraste dos chips e opções selecionadas em fundo claro
+- [x] Listar revisões programadas no painel inicial e individualmente no calendário
