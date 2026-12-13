@@ -2,7 +2,8 @@
 
 Aplicativo Android de planejamento de estudos com armazenamento local, calendário, registro de sessões, cronômetro, revisões e importação de planos por CSV/XLSX. O projeto está na versão **2.0.2** e foi organizado para funcionar sem conta, sem backend de dados e sem sincronização automática.
 
-![Arquitetura do aplicativo](docs/images/arquitetura.png)
+<img width="3120" height="964" alt="image" src="https://github.com/user-attachments/assets/e2c7c040-f8bc-4323-81d4-0ed27056113b" />
+
 
 ## O que está entregue
 
